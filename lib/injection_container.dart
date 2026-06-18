@@ -12,7 +12,7 @@ Future<void> configureDependencies() async {
   // Initialize Supabase
   await Supabase.initialize(
     url: AppConstants.supabaseUrl,
-    anonKey: AppConstants.supabaseAnonKey,
+    publishableKey: AppConstants.supabaseAnonKey,
   );
 
   // Register external dependencies

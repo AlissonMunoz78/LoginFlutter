@@ -25,7 +25,7 @@ class EmailVerificationSentPage extends StatelessWidget {
                   width: 120,
                   height: 120,
                   decoration: BoxDecoration(
-                    color: theme.colorScheme.primary.withOpacity(0.1),
+                    color: theme.colorScheme.primary.withValues(alpha: 0.1),
                     shape: BoxShape.circle,
                   ),
                   child: Icon(
@@ -51,7 +51,7 @@ class EmailVerificationSentPage extends StatelessWidget {
                 Text(
                   'Hemos enviado un enlace de verificación a:',
                   style: theme.textTheme.bodyLarge?.copyWith(
-                    color: theme.colorScheme.onSurface.withOpacity(0.7),
+                    color: theme.colorScheme.onSurface.withValues(alpha: 0.7),
                   ),
                   textAlign: TextAlign.center,
                 ),
@@ -81,10 +81,10 @@ class EmailVerificationSentPage extends StatelessWidget {
                 Container(
                   padding: const EdgeInsets.all(16),
                   decoration: BoxDecoration(
-                    color: Colors.amber.withOpacity(0.1),
+                    color: Colors.amber.withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
-                      color: Colors.amber.withOpacity(0.3),
+                      color: Colors.amber.withValues(alpha: 0.3),
                     ),
                   ),
                   child: Row(
@@ -150,7 +150,7 @@ class EmailVerificationSentPage extends StatelessWidget {
                 Text(
                   '¿No encuentras el correo? Revisa tu carpeta de spam.',
                   style: theme.textTheme.bodySmall?.copyWith(
-                    color: theme.colorScheme.onSurface.withOpacity(0.5),
+                    color: theme.colorScheme.onSurface.withValues(alpha: 0.5),
                   ),
                   textAlign: TextAlign.center,
                 ),
@@ -192,7 +192,7 @@ class EmailVerificationSentPage extends StatelessWidget {
         const SizedBox(width: 12),
         Icon(
           icon,
-          color: theme.colorScheme.primary.withOpacity(0.7),
+          color: theme.colorScheme.primary.withValues(alpha: 0.7),
           size: 20,
         ),
         const SizedBox(width: 8),

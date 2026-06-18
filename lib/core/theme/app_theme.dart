@@ -91,16 +91,15 @@ class AppTheme {
           color: textSecondaryColor,
         ),
         hintStyle: GoogleFonts.inter(
-          color: textSecondaryColor.withOpacity(0.6),
+          color: textSecondaryColor.withValues(alpha: 0.6),
         ),
       ),
-      cardTheme: CardTheme(
-        color: surfaceColor,
-        elevation: 0,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
-        ),
-      ),
+      cardTheme: CardThemeData(
+  elevation: 2,
+  shape: RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(16),
+  ),
+),
     );
   }
 }
